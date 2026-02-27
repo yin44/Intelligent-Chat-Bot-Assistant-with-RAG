@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.egg-info/
+.tox/
+.ipynb_checkpoints/
+dist/
+build/
+
+# Editor-specific files
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Uploaded files
+uploads/
+
+# Database files
+*.sqlite3
+/chroma_db/
+
+# Logs
+*.log
